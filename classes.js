@@ -23,8 +23,8 @@
     {
       id: "everyday",
       name:  { en: "Everyday English Class", "zh-hans": "日常英语班", "zh-hant": "日常英語班" },
-      time:  { en: "Mondays & Thursdays, 7:30pm", "zh-hans": "周一、周四晚上 7:30", "zh-hant": "星期一、星期四晚上 7:30" },
-      slot:  { en: "Mondays & Thursdays 7:30–9:00 PM", "zh-hans": "周一、周四晚上 7:30–9:00", "zh-hant": "星期一、星期四晚上 7:30–9:00" },
+      time:  { en: "Mondays, 7:30pm", "zh-hans": "周一晚上 7:30", "zh-hant": "星期一晚上 7:30" },
+      slot:  { en: "Mondays 7:30–9:00 PM", "zh-hans": "周一晚上 7:30–9:00", "zh-hant": "星期一晚上 7:30–9:00" },
       mode:  { en: "In person", "zh-hans": "线下", "zh-hant": "實體" },
       level: { en: "Beginner", "zh-hans": "初级", "zh-hant": "初級" },
       blurb: {
@@ -32,7 +32,7 @@
         "zh-hans": "日常生活用得上的英语：坐公交、问价钱、考驾照。零基础也能来。",
         "zh-hant": "日常生活用得上的英語：搭巴士、問價錢、考車牌。零基礎也能來。"
       },
-      value: "日常英语班 Everyday English Class (Mon & Thu 7:30–9:00 PM, in person)"
+      value: "日常英语班 Everyday English Class (Mon 7:30–9:00 PM, in person)"
     },
     {
       id: "beginner-online",
@@ -65,8 +65,8 @@
     {
       id: "work",
       name:  { en: "Workplace English", "zh-hans": "职场英语班", "zh-hant": "職場英語班" },
-      time:  { en: "Tuesdays & Fridays, 7:30pm", "zh-hans": "周二、周五晚上 7:30", "zh-hant": "星期二、星期五晚上 7:30" },
-      slot:  { en: "Tuesdays & Fridays 7:30–9:00 PM", "zh-hans": "周二、周五晚上 7:30–9:00", "zh-hant": "星期二、星期五晚上 7:30–9:00" },
+      time:  { en: "Coming soon — time to be announced", "zh-hans": "筹备中，时间待定", "zh-hant": "籌備中，時間待定" },
+      slot:  { en: "Coming soon", "zh-hans": "筹备中", "zh-hant": "籌備中" },
       mode:  { en: "In person", "zh-hans": "线下", "zh-hant": "實體" },
       level: { en: "Intensive", "zh-hans": "强化", "zh-hant": "強化" },
       blurb: {
@@ -74,7 +74,7 @@
         "zh-hans": "在服务行业用得上的英语：接电话订位、问清楚客人的要求。零基础也能来。",
         "zh-hant": "在服務行業用得上的英語：接電話訂位、問清楚客人的要求。零基礎也能來。"
       },
-      value: "职场英语班 Workplace English (Tue & Fri 7:30–9:00 PM, in person)"
+      value: "职场英语班 Workplace English (coming soon)"
     }
   ];
 
