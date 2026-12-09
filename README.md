@@ -33,9 +33,14 @@ or serve the folder over HTTP.
 
 ## Changing the class schedule
 
-**Edit `classes.js` and nothing else.** Both the home page's schedule table and
-the registration form's checkboxes render from the same `schedule` array, so
-they cannot drift apart. Adding, removing, or rescheduling a class is one edit.
+1. **Edit the `schedule` array in `classes.js`.** Both the home page's schedule
+   table and the registration form's checkboxes render from it, so they cannot
+   drift apart.
+2. **Change the version on the `classes.js` script tag** in both `index.html` and
+   `Join.html`, using the date: `classes.js?v=20261209`. Browsers can keep an old
+   `classes.js` for days; a new version makes them download the file again.
+3. **Deploy after merging to `main`.** In cPanel, open Git Version Control →
+   Manage → Pull or Deploy, then click Update from Remote and Deploy HEAD Commit.
 
 Each entry needs `name`, `time`, `slot`, `mode`, `level` and `blurb` in all
 three languages, plus a language-independent `value`.

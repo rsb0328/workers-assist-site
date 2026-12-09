@@ -5,7 +5,9 @@
 //   Join.html     renders its sign-up checkboxes from `schedule`.
 //
 // To add, remove, or reschedule a class, change the `schedule` array below.
-// Both pages update automatically — no other file needs touching.
+// Both pages render from it. Then change the `?v=` on the classes.js script tag
+// in index.html and Join.html, or returning visitors may keep seeing the old
+// schedule from their browser cache.
 //
 // `value` is what gets recorded in the Google Form response. Keep it stable
 // across interface languages so the responses sheet stays filterable, and keep
